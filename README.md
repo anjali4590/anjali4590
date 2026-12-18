@@ -22,6 +22,6 @@
 
 ### 📫 Connect & Availability
 * **Currently:** Incoming **Data Analyst Intern** at Unified Mentor Pvt. Ltd. *(Dec 2026 – Mar 2027)*
-* **Open to:** Entry-level **Data Analyst**, **Biotech Analyst**, and **Business Analyst** roles (Full-time /on-site / Hybrid )
+* **Open to:** Entry-level **Data Analyst**, **Biotech Analyst**, and **Business Analyst** roles **immediately** (Full-time /on-site / Hybrid )
 * **LinkedIn:** [https://www.linkedin.com/in/anjali-duhan-a143a62b3/]
 * **Email:** anjaliduhnn222@gmail.com
